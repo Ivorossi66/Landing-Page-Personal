@@ -1,0 +1,355 @@
+:root{
+    --principal: #780000;
+    --secundario: #c1121f;
+    --terciario: #fdf0d5;
+    --cuarto: #003049;
+    --quinto: black;
+
+    --FuentePrincipal: "Staatliches", cursive;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    min-height: 100vh;
+}
+.navbar {
+  background-color: var(--cuarto)!important;
+  padding: 1rem;
+}
+.navbar img{
+    width: 150px;
+}
+/* Contenedor interno del navbar */
+.container-fluid {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Marca del sitio (Navbar) */
+.navbar-brand {
+  color: #000000 !important;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.navbar-brand:hover {
+  color: var(--cuarto) !important;
+}
+
+/* Botón hamburguesa */
+.navbar-toggler {
+  border: 1px white solid;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
+/* Contenedor del menú colapsable */
+.navbar-collapse {
+  justify-content: flex-end;
+}
+
+/* Lista de navegación */
+.navbar-nav {
+  gap: 2rem;
+}
+
+/* Ítems de la lista */
+.nav-item {
+  padding: 0 0.5rem;
+}
+
+/* Enlaces del navbar */
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--terciario) !important;
+}
+
+
+/* Enlace deshabilitado */
+.nav-link.disabled {
+  color: #888 !important;
+  pointer-events: none;
+}
+
+.fondoIMG{
+    background-image: url(../img/programacion.jpg);
+    background-size: cover;
+}
+
+.titulo-cont {
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+.titulo-cont h1{
+    font-size: 60px;
+    color: white;
+}
+.titulo-cont p {
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bold;
+}
+/* CUERPO */
+body{
+    background-color: var(--cuarto);
+}
+
+#titulo{
+    text-align: center;
+    font-size: 50px;
+    color: var(--terciario);
+}
+
+/* SECCIÓN SERVICIOS */
+.servicios {
+    padding: 20px;
+    text-align: center;
+    background-color: var(--quinto);
+}
+.tarjetas-servicios{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.tarjeta img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.tarjeta{
+    background-color: white;
+    padding: 40px;
+    border-radius: 50px;
+    width: 600px;
+}
+.tarjeta h2{
+    padding: 5px;
+    font-size: 25px;
+    font-style: oblique;
+    color: var(--secundario);
+}
+.tarjeta p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: black;
+}
+
+/* SECCION SOBRE MI */
+.sobreMi{
+    padding-bottom: 15px;
+    
+}
+.sobreMi img {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  clip-path: circle(150px);
+}
+
+.sobreMi p{
+    font-size: 1rem;
+}
+.descp {
+  background-color: white;
+  padding: 20px;
+  border-bottom-left-radius: 50px;
+  border-top-right-radius: 50px;
+  width: 40%;
+  min-width: 300px; /* Para que no se encoja demasiado en celulares */
+  text-align: center;
+}
+
+/* SECCIÓN PORTAFOLIO */
+
+.Portafolio{
+    background-color: var(--quinto) !important;
+    padding-top: 10px;
+}
+
+/* Contenedor general */
+.tarjetas-port {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Cada tarjeta de proyecto */
+.port-item {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 300px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.port-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Imagen */
+.port-item img {
+  width: 100%;
+  height: 50%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Título */
+.port-item h2 {
+  font-size: 25px;
+  margin: 15px 0 5px 0;
+  padding: 5px;
+  color: var(--secundario);
+}
+
+/* Descripción */
+.port-item p {
+  font-size: 1rem;
+  padding: 0 15px 20px;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tarjetas-port {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .port-item {
+    max-width: 90%;
+  }
+}
+
+/* SECCIÓN CONTACTO */
+
+.contacto {
+  padding: 40px 20px;
+  background-color: var(--cuarto);
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 50px;
+  margin-bottom: 30px;
+  color: var(--terciario)
+}
+
+.formulario-contacto {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formulario-contacto label {
+  text-align: left;
+  font-weight: bold;
+  color: white;
+  font-size: 1rem;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.formulario-contacto button {
+  padding: 12px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.formulario-contacto button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+  .contacto {
+    padding: 30px 15px;
+  }
+
+  .formulario-contacto {
+    width: 100%;
+  }
+}
+
+/* FOOTER */
+footer{
+    background-color: var(--quinto);
+    justify-content: center;
+    text-align: center;
+}
+footer nav{
+    padding: 20px;
+}
+footer a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+}
+footer svg{
+    width: 30px;
+    height: 30px;
+    margin: 0 5px;
+}
+footer hr{
+    border: none;
+    padding: 1px;
+    height: 3px;
+    background: linear-gradient(to right, #ffffff, var(--cuarto));
+    border-radius: 5px;
+}
+
+footer img{
+    width: 200px;   
+}
+.derechos{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.derechos p {
+    font-size: 18px;
+    color: white;
+}
+.derechos svg{
+    width: 18px;
+    height: 18px;
+    color: white;
+}
